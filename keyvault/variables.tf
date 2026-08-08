@@ -51,8 +51,8 @@ variable "soft_delete_retention_days" {
 
 variable "enabled_for_deployment" {
   description = "[Optional] Specifies whether Azure Virtual Machines are permitted to retrieve certificates stored as secrets from the Key Vault"
-  type    = bool
-  default = false
+  type        = bool
+  default     = false
 }
 
 variable "enabled_for_disk_encryption" {

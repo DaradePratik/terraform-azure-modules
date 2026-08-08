@@ -8,7 +8,7 @@ locals {
       })
     }
   ]...)
-   
+
   routes = merge([
     for rt_name, rt in var.route_tables : {
       for route_name, route in try(rt.routes, {}) :
@@ -19,10 +19,10 @@ locals {
     }
   ]...)
 
-subnet_nsg_associations = {
-    for subnet_name, subnet in var.subnets : subnet_name => subnet if try(subnet.network_security_group, null) != null}
+  subnet_nsg_associations = {
+  for subnet_name, subnet in var.subnets : subnet_name => subnet if try(subnet.network_security_group, null) != null }
 
-subnet_route_table_associations = { 
-    for subnet_name, subnet in var.subnets : subnet_name => subnet if try(subnet.route_table, null) != null}
+  subnet_route_table_associations = {
+  for subnet_name, subnet in var.subnets : subnet_name => subnet if try(subnet.route_table, null) != null }
 
 }
