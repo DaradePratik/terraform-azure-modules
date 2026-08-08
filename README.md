@@ -6,11 +6,13 @@ The modules in this repository are designed to be consumed by Azure Landing Zone
 
 ## Available Modules
 
-| Module | Description |
-|---------|-------------|
-| Networking | Azure Virtual Network, Subnets, Network Security Groups, Route Tables, Routes, and Associations |
+| Module             | Description                                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------------------------------- |
+| **Networking**     | Creates Azure Virtual Networks, Subnets, Network Security Groups, Route Tables, Routes, and their associations. |
+| **Key Vault**      | Creates Azure Key Vaults with support for RBAC authorization, network ACLs, and configurable security settings. |
+| **Resource Group** | Creates Azure Resource Groups with configurable tags and location.                                              |
 
-More modules will be added over time.
+Additional modules will be added as the library grows.
 
 ## Repository Structure
 
@@ -18,40 +20,42 @@ More modules will be added over time.
 terraform-azure-modules/
 │
 ├── networking/
-│
-├── key-vault/               (planned)
-├── storage-account/         (planned)
-├── application-gateway/     (planned)
-├── private-endpoint/        (planned)
-└── ...
+├── key-vault/
+├── resource-group/
+└── README.md
 ```
 
 ## Design Principles
 
-- Reusable Terraform modules
-- Enterprise-focused design
-- Azure Landing Zone compatible
-- Configuration-driven
-- Modular and easy to maintain
+* Reusable Terraform modules
+* Enterprise-focused design
+* Azure Landing Zone compatible
+* Configuration-driven
+* Modular and easy to maintain
+* Consistent module interfaces and outputs
 
 ## Documentation
 
 Each module contains its own `README.md` with:
 
-- Requirements
-- Inputs
-- Outputs
-- Usage
-- Configuration examples
+* Overview
+* Requirements
+* Inputs
+* Outputs
+* Usage
+* Configuration notes
 
 ## Roadmap
 
-Planned modules include:
+The module library will continue to expand with support for:
 
-- Key Vault
-- Storage Account
-- Private Endpoint
-- Log Analytics
-- Application Gateway
-- Managed Identity
-- Virtual Machine
+* Storage Account
+* Application Gateway
+* Private Endpoint
+* Log Analytics Workspace
+* Managed Identity
+* Virtual Machine
+* Azure Firewall
+* Bastion
+* Recovery Services Vault
+* Virtual Network Peering
